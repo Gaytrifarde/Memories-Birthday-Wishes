@@ -35,10 +35,10 @@ Birthday-Surprise-Website/
 ├── happy-birthday-357371.mp3
 ├── gift 1.png
 ├── gift 2.png
-├── R 1.jpeg
-├── R 2.jpeg
-├── R 3.jpeg
-├── R 4.jpeg
-├── R 5.jpeg
-├── R 6.Jpeg
+├── image1.jpeg
+├── image2.jpeg
+├── image3.jpeg
+├── image4.jpeg
+├── image5.jpeg
+├── image6.Jpeg
 └── README.md
